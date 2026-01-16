@@ -6,7 +6,7 @@ The goal of this project is to simplify the learning process by providing **step
 ---
 
 ## 🚀 Features
-- 🔄 **Sorting Algorithms Visualization**
+- 🔄 **Sorting Algorithm Visualization**
   - Bubble Sort  
   - Merge Sort  
   - Quick Sort  
